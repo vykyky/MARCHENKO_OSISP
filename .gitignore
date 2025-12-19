@@ -1,0 +1,17 @@
+[Bb]in/
+[Oo]bj/
+
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+*.g.cs
+*.g.i.cs
+
+.vs/
+
+*.ncb
+*.sdf
+*.opensdf
+*.log
